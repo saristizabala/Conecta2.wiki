@@ -1,1 +1,5 @@
-Welcome to the Conecta2 wiki!
+Integrantes:
+|Integrantes|rol|
+|-|-|
+|Samuel Aristizabal|desarrollador|
+|Juan Gutierrez |desarrollador|
