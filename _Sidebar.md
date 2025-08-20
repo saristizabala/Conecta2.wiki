@@ -1,2 +1,2 @@
 #### Modelo conceptual
-[Enunciado del proyecto](Enunciado del proyecto)
+[enunciado](Enunciado del proyecto)
