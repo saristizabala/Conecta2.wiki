@@ -1,4 +1,4 @@
 #### Modelo conceptual
-*[Enunciado del proyecto](enunciadodelproyecto)
+* [Enunciado del proyecto](enunciadodelproyecto)
 
-*[Modelo Conceptual](modeloConceptual)
+* [Modelo Conceptual](modeloConceptual)
