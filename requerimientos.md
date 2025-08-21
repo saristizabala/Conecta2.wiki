@@ -1,0 +1,2 @@
+|Código|Descripción|Rol|Usuario Funcional|
+|-|-|-|-|
