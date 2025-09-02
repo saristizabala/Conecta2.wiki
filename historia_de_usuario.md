@@ -19,4 +19,4 @@
 |[HU017](HU017)|Vinculación y segumiento de los pagos y servicios|Como cliente y sistema, quiero que todo servicio aceptado esté vinculado a un pago válido, para asegurar que solo servicios con pago confirmado avancen. |Samuel |
 |[HU018](HU018)|Gestión de estado de los servicios|Como cliente, quiero ver el estado de mis servicios Pendiente, Aceptado, En proceso, Finalizado) , para hacer seguimiento en tiempo real. |Juan David |
 |[HU019](HU019)|Visualización del estado de los servicios|Como trabajador, quiero ver el estado de mis servicios aceptados, para organizar mi agenda y tareas. |Samuel |
-|[HU020](HU020)|dministración para gestión del sistema|Como cliente y trabajador, quiero consultar mi historial de servicios y evaluaciones, para revisar actividad pasada y desempeño. |Juan David |
+|[HU020](HU020)|Administración para gestión del sistema|Como cliente y trabajador, quiero consultar mi historial de servicios y evaluaciones, para revisar actividad pasada y desempeño. |Juan David |
