@@ -2,7 +2,7 @@
 |-|-|-|-|
 |[HU001](HU001)|Registro de cuidador |Como cliente, quiero registrarme en el sistema, para crear mi cuenta y acceder a los servicios. |Samuel |
 |[HU002](HU002)|Inicio de sesión y cierre de sesión |Como cliente, quiero iniciar sesión y cerrar sesión en el sistema, para acceder a mi cuenta de manera segura. |Juan David |
-|[HU003](HU003)|Recuperación de contraseña |Como cliente, quiero gestionar mi cuenta, para mantener mis datos actualizados y eliminarla si lo deseo. |Samuel |
+|[HU003](HU003)|Gestión de la cuenta |Como cliente, quiero gestionar mi cuenta, para mantener mis datos actualizados y eliminarla si lo deseo. |Samuel |
 |[HU004](HU004)|Edición de perfil de cuidador |Como cliente, quiero publicar un servicio, para ofrecerlo a trabajadores interesados. |Juan David |
 |[HU005](HU005)|Validación de correo electrónico y contraseña segura |Como cliente, quiero editar o eliminar un servicio pendiente, para mantenerlo actualizado o retirarlo antes de ser aceptado. |Samuel |
 |[HU006](HU006)|Verificación de cuentas duplicadas |Como trabajador, quiero registrarme en el sistema, para crear mi cuenta y ofrecer mis servicios. |Juan David |
