@@ -13,10 +13,10 @@
 |[HU011](HU011)|Sistema de Pago y Gestión|Como cliente, quiero realizar pagos de forma segura, para garantizar que el trabajador reciba la compensación acordada. |Juan David |
 |[HU012](HU012)|Generación de comprobantes de pago|Como cliente y sistema, quiero validar y registrar el estado de los pagos, para controlar transacciones pendientes, procesadas o fallidas. |Samuel |
 |[HU013](HU013)|Soporte y atención al usuario|Como cliente, quiero activar funciones de seguridad como botón de emergencia y seguimiento, para protegerme durante la prestación del servicio. |Juan David |
-|[HU014](HU014)|solicitudes de servicio|Como cliente, quiero que mis servicios reciban múltiples ofertas, para comparar opciones y elegir la mejor. |Samuel |
-|[HU015](HU015)|aceptación del servicio|Como cliente, quiero seleccionar una oferta ganadora, para asignar formalmente el servicio a un trabajador. |Juan David |
+|[HU014](HU014)|Solicitudes de servicio|Como cliente, quiero que mis servicios reciban múltiples ofertas, para comparar opciones y elegir la mejor. |Samuel |
+|[HU015](HU015)|Aceptación del servicio|Como cliente, quiero seleccionar una oferta ganadora, para asignar formalmente el servicio a un trabajador. |Juan David |
 |[HU016](HU016)|Gestión de solicitudes de servicio|Como trabajador, quiero enviar múltiples ofertas en distintos servicios, y modificarlas si son rechazadas, para tener más oportunidades de trabajo. |Samuel |
-|[HU017](HU017)|Vinculación y segumiento de los pagos y servicios|Como cliente y sistema, quiero que todo servicio aceptado esté vinculado a un pago válido, para asegurar que solo servicios con pago confirmado avancen. |Samuel |
+|[HU017](HU017)|Vinculación y seguimiento de los pagos y servicios|Como cliente y sistema, quiero que todo servicio aceptado esté vinculado a un pago válido, para asegurar que solo servicios con pago confirmado avancen. |Samuel |
 |[HU018](HU018)|Gestión de estado de los servicios|Como cliente, quiero ver el estado de mis servicios Pendiente, Aceptado, En proceso, Finalizado) , para hacer seguimiento en tiempo real. |Juan David |
 |[HU019](HU019)|Visualización del estado de los servicios|Como trabajador, quiero ver el estado de mis servicios aceptados, para organizar mi agenda y tareas. |Samuel |
 |[HU020](HU020)|Administración para gestión del sistema|Como cliente y trabajador, quiero consultar mi historial de servicios y evaluaciones, para revisar actividad pasada y desempeño. |Juan David |
