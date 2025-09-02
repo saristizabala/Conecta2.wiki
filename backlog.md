@@ -3,7 +3,7 @@
 Código | HU | PHU* | Sprint1 | Sprint2 | Responsable
 -- | -- | -- | -- | -- | --
 
-# **Sprint Backlog **
+# **Sprint Backlog**
 
 Código | HU | PHU* | Responsable
 -- | -- | -- | --
