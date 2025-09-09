@@ -24,7 +24,7 @@
 | [HU020](HU020) | Administración para gestión del sistema                      | L     |         |         |         |         | X       | Juan David  |
 
 
-# **Sprint Backlog – MVP (Mínimo producto viable)**
+# **Sprint Backlog (1) – MVP (Mínimo producto viable)**
 
 | Código         | HU                               | PHU\* | Responsable |
 | -------------- | -------------------------------- | ----- | ----------- |
@@ -32,7 +32,8 @@
 | [HU002](HU002) | Registro de cuenta de trabajador | M     | Juan David  |
 | [HU003](HU003) | Autenticación de usuarios        | M     | Juan David  |
 | [HU004](HU004) | Gestión de la cuenta             | S     | Samuel      |
-|--|--|--|--|
+
+
 
 
 
