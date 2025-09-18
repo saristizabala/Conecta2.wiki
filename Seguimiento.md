@@ -5,6 +5,6 @@
 |Asistentes|Devolopers: Samuel / Juan David|
 
 
-|Código|Descripción|Rol|Usuario Funcional|
-|-|-|-|-|
-|<WEAF|ASTT|AWT|SERAHY|
+|HU|Developer|Que ha hecho?|Bloqueantes?|Que voy a hacer?|
+|-|-|-|-|-|
+| | | | | |
