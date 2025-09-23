@@ -20,5 +20,5 @@
 
 |HU|Developer|Que ha hecho?|Bloqueantes?|Que voy a hacer?|
 |-|-|-|-|-|
-|HU-001|Samuel |- Perfeccionar el servicio para autenticar la cuenta del cliente |Problemas al cargarlo, no funciona la funcion JavaMail|HU-001|
-|HU-002|Juan David|- Pruebas de registro con servicio post y get y servicio frontend en flutter|Visualizacion y conección del backend con flutter|HU-002|
+|HU-001|Samuel |- Perfeccionar el servicio para autenticar la cuenta del cliente |Problemas al cargarlo, no funciona la función JavaMail|HU-001|
+|HU-002|Juan David|- Pruebas de registro con servicio post y get y servicio frontend en flutter|Visualizacion y conexión del backend con flutter|HU-002|
