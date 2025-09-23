@@ -20,5 +20,5 @@
 
 |HU|Developer|Que ha hecho?|Bloqueantes?|Que voy a hacer?|
 |-|-|-|-|-|
-|HU-001|Samuel |- Crear servicio para autenticar la cuenta del cliente |Problemas al cargarlo, no funciona la funcion JavaMail|HU-001|
+|HU-001|Samuel |- Perfeccionar el servicio para autenticar la cuenta del cliente |Problemas al cargarlo, no funciona la funcion JavaMail|HU-001|
 |HU-002|Juan David|- Crear servicio para registrar la cuenta del trabajador |Problema para probar el backend en servicio post |HU-002|
