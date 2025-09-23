@@ -7,7 +7,7 @@
 
 |HU|Developer|Que ha hecho?|Bloqueantes?|Que voy a hacer?|
 |-|-|-|-|-|
-|HU-001|Samuel |- Crear servicio para registrar la cuenta del cliente |Problemas al cargarlo a render |HU-001|
+|HU-001|Samuel |- Crear servicio para registrar la cuenta del cliente |no autentica el usuario, solo se crearon los atributos |HU-001|
 |HU-002|Juan David|- Crear servicio para registrar la cuenta del trabajador |Problema para probar el backend en servicio post |HU-002|
 
 
