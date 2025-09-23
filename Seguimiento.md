@@ -14,7 +14,7 @@
 |N°2|Sprint 1|
 |-|-|
 |Fecha|22/09/2025|
-|Hora|9:30 a.m.|
+|Hora|7:00 p.m.|
 |Asistentes|Devolopers: Samuel / Juan David|
 
 
