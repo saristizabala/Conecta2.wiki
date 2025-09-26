@@ -34,4 +34,4 @@
 |HU|Developer|Que ha hecho?|Bloqueantes?|Que voy a hacer?|
 |-|-|-|-|-|
 |HU-003|Samuel |- usuario registrado, revisa que correo y telefono no se repitan y envia token al correo para verificar el usuario |Aun no se realiza el frontend, el servicio solo funciona como backend|HU-003|
-|HU-00|Juan David|- ||HU-00|
+|HU-002|Juan David|- servicio realizado, conexion con el frontent y correcto funcionamiento | no aplica |HU-004|
