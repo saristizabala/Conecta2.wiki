@@ -33,5 +33,5 @@
 
 |HU|Developer|Que ha hecho?|Bloqueantes?|Que voy a hacer?|
 |-|-|-|-|-|
-|HU-001|Samuel |-  |Problemas al cargarlo, no funciona la función JavaMail|HU-001|
-|HU-002|Juan David|- Pruebas de registro con servicio post y get y servicio frontend en flutter|Visualizacion y conexión del backend con flutter|HU-002|
+|HU-003|Samuel |- usuario registrado, revisa que correo y telefono no se repitan y envia token al correo para verificar el usuario |Aun no se realiza el frontend, el servicio solo funciona como backend|HU-003|
+|HU-00|Juan David|- ||HU-00|
