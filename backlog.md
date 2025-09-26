@@ -4,8 +4,8 @@
 | -------------- | ------------------------------------------------------------ | ----- | ------- | ------- | ------- | ------- | ------- | ----------- |
 | [HU001](HU001) | Registro de cuenta de cliente                                | M     | X       |         |         |         |         | Samuel      |
 | [HU002](HU002) | Registro de cuenta de trabajador                             | M     | X       |         |         |         |         | Juan David  |
-| [HU003](HU003) | Autenticación de usuarios                                    | M     | X       |         |         |         |         | Juan David  |
-| [HU004](HU004) | Gestión de la cuenta                                         | S     | X       |         |         |         |         | Samuel      |
+| [HU003](HU003) | Autenticación de usuarios                                    | M     | X       |         |         |         |         | Samuel  |
+| [HU004](HU004) | Gestión de la cuenta                                         | S     | X       |         |         |         |         | Juan David      |
 | [HU005](HU005) | Publicación de servicios                                     | M     |         | X       |         |         |         | Juan David  |
 | [HU006](HU006) | Edición y eliminación de servicios publicados                | S     |         | X       |         |         |         | Samuel      |
 | [HU007](HU007) | Calificación del Servicio                                    | M     |         | X       |         |         |         | Juan David  |
