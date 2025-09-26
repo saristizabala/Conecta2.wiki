@@ -26,8 +26,8 @@
 
 |N°3|Sprint 1|
 |-|-|
-|Fecha|25/09/2025|
-|Hora|2:00 p.m.|
+|Fecha|23/09/2025|
+|Hora|8:00 p.m.|
 |Asistentes|Devolopers: Samuel / Juan David|
 
 
@@ -35,3 +35,16 @@
 |-|-|-|-|-|
 |HU-003|Samuel |- usuario registrado, revisa que correo y telefono no se repitan y envia token al correo para verificar el usuario |Aun no se realiza el frontend, el servicio solo funciona como backend|HU-003|
 |HU-002|Juan David|- servicio realizado, conexion con el frontent y correcto funcionamiento | no aplica |HU-004|
+
+
+|N°4|Sprint 1|
+|-|-|
+|Fecha|25/09/2025|
+|Hora|2:00 p.m.|
+|Asistentes|Devolopers: Samuel / Juan David|
+
+
+|HU|Developer|Que ha hecho?|Bloqueantes?|Que voy a hacer?|
+|-|-|-|-|-|
+|HU-003|Samuel |- se realizo el frontend correspondiente al formulario de registro e inicio de sesion |no se ha logrado conectar el backend con el frontend |HU-003|
+|HU-004|Juan David|- servicio realizado en el backend, el usuario puede gestionar los datos | no se ha conectado con el frontend |HU-004|
