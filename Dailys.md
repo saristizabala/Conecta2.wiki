@@ -1,10 +1,10 @@
-# 📝 Registro de Sprints
+# Registro de Sprints
 
-## 📌 Sprint 1
+## Sprint 1
 
 ---
 
-### ✅ N°1  
+### N°1  
 **Fecha:** 18/09/2025  
 **Hora:** 9:50 a.m.  
 **Asistentes:** Developers: Samuel / Juan David  
@@ -16,7 +16,7 @@
 
 ---
 
-### ✅ N°2  
+###  N°2  
 **Fecha:** 22/09/2025  
 **Hora:** 7:00 p.m.  
 **Asistentes:** Developers: Samuel / Juan David  
@@ -28,7 +28,7 @@
 
 ---
 
-### ✅ N°3  
+###  N°3  
 **Fecha:** 23/09/2025  
 **Hora:** 8:00 p.m.  
 **Asistentes:** Developers: Samuel / Juan David  
@@ -40,7 +40,7 @@
 
 ---
 
-### ✅ N°4  
+###  N°4  
 **Fecha:** 25/09/2025  
 **Hora:** 2:00 p.m.  
 **Asistentes:** Developers: Samuel / Juan David  
