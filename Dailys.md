@@ -49,3 +49,21 @@
 |--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
 | HU-003 | Samuel    | - Se realizó el frontend correspondiente al formulario de registro e inicio de sesión | No se ha logrado conectar el backend con el frontend          | HU-003            |
 | HU-004 | Juan David| - Servicio realizado en el backend, el usuario puede gestionar los datos         | No se ha conectado con el frontend                            | HU-004            |
+
+
+## Sprint 2
+
+---
+
+### N°1  
+**Fecha:** 30/09/2025  
+**Hora:** 09:10 a.m.  
+**Asistentes:** Developers: Samuel / Juan David  
+
+| HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
+|--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
+| HU-005 | Juan David    | - Publicación de servicios en el rol de cliente                           | Falta modificar la lógica del login para guardar el JWT para publicar un servicio que corresponda a ese único usuario del login      | HU-005            |
+| HU-006 | Samuel| - Edición y eliminación de servicios publicados                       | Problemas con JWT para editar, eliminar y guardar un servicio            | HU-006            |
+
+---
+
