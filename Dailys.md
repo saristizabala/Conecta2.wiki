@@ -62,8 +62,8 @@
 
 | HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
-| HU-005 | Juan David    | - Publicación de servicios en el rol de cliente                           | Falta modificar la lógica del login para guardar el JWT para publicar un servicio que corresponda a ese único usuario del login      | HU-005            |
-| HU-006 | Samuel| - Edición y eliminación de servicios publicados                       | Problemas con JWT para editar, eliminar y guardar un servicio            | HU-006            |
+| HU-005 | Juan David    | - Creación de controladores, base de datos de los servicios y en frontend visualización de publicación de nuevos servicios                          | Falta modificar la lógica del login para guardar el JWT para publicar un servicio que corresponda a ese único usuario del login      | HU-005            |
+| HU-006 | Samuel| - Se logra editar datos del servicio pero no guardarlos, ni eliminarlos                     | Problemas con JWT para editar, eliminar y guardar un servicio            | HU-006            |
 
 ---
 
