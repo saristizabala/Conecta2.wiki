@@ -63,7 +63,7 @@
 | HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
 | HU-003 | Samuel| - Se logra la conexión del frontend con el backend y se registra y el usuario puede iniciar sesión                   | no hay bloqueantes      | Reponer la deuda técnica en la BD porque no se ha cargado a render           |
-| HU-004 | Juan David    | - Se realiza la interfaz para el usuario y puede guardar los datos editados  |     | seguir con HU005          |
+| HU-004 | Juan David    | - Se realiza la interfaz para el usuario y puede guardar los datos editados  | no hay bloqueantes    | seguir con HU005          |
 
 ---
 
@@ -74,7 +74,7 @@
 
 | HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
-| HU-005 | Juan David    | - Creación de controladores, tabla en la base de datos de los servicios. Por el lado de frontend, visualización de publicación de nuevos servicios                          | Falta modificar la lógica del login para guardar el JWT para publicar un servicio que corresponda a ese único usuario del login      | HU-005            |
+| HU-005 | Juan David    | - Creación de controladores, tabla en la base de datos de los servicios. Por el lado de frontend, visualización de publicación de nuevos servicios                          | Falta modificar la lógica del login para guardar el JWT para publicar un servicio que corresponda a ese único usuario del login      | Solucionar problema con la api de creación del servicio para poder crearlo y que el perfil de cliente pueda visualizarlo en su interfaz          |
 | Deuda Tecnica | Samuel| - Se modifico la app para que utilizara como BD postgres en lugar de h2 y se conecto la BD a render   | se desconecto el frontend del backend           | reconexion del Backend y el frontend            |
 
 ---
