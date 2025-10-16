@@ -12,5 +12,4 @@
 -----
 #### Seguimiento
 * [Dailys_Sprint1](Dailys_Sprint1)
-* [Dailys_Sprint1](Dailys_Sprint1)
 * [Dailys_Sprint2](Dailys_Sprint2)
