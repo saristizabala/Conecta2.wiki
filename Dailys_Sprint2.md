@@ -26,3 +26,15 @@
 | Deuda Tecnica | Samuel| - Se modifico la app para que utilizara como BD postgres en lugar de h2 y se conecto la BD a render   | se desconecto el frontend del backend           | reconexion del Backend y el frontend            |
 
 ---
+
+### N°3  
+**Fecha:** 14/10/2025  
+**Hora:** 09:10 a.m.  
+**Asistentes:** Developers: Samuel / Juan David  
+
+| HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
+|--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
+|  | Juan David    |                       |   | 
+|  |    |             |
+
+---
