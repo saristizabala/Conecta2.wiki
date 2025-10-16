@@ -11,6 +11,6 @@
 * [SprintBacklog](SprintBacklog)
 -----
 #### Seguimiento
-* [DailysSprint1](DailysSprint1)
+* [Dailys_Sprint1](Dailys_Sprint1)
 * [Dailys Sprint1](Dailys Sprint1)
 * [Dailys Sprint2](Dailys Sprint2)
