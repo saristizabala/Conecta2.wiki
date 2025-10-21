@@ -28,13 +28,13 @@
 ---
 
 ### N°3  
-**Fecha:** 14/10/2025  
+**Fecha:** 16/10/2025  
 **Hora:** 09:10 a.m.  
 **Asistentes:** Developers: Samuel / Juan David  
 
 | HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
 |  | Juan David    |                       |   | 
-|  | Samuel   |             |
+|Deuda Técnica  | Samuel   |  se logro la reconexion del forntend y el backend y el correcto funcionamiento del programa, registrando, cargando a los usuarios a la BD e iniciando sesion  |
 
 ---
