@@ -34,7 +34,7 @@
 
 | HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
-|  | Juan David    |                       |   | 
+|HU005-HU006  | Juan David    | Se realizo correctgamente las publicaciones del los servicios, logrando borrar el servicio solo si esta en estado pendiente |Aún no se logran la edición de los servicios | Solucionar la opcioón de edicion del servicio publicado por parte del cliente| 
 |Deuda Técnica  | Samuel   |  se logro la reconexion del forntend y el backend y el correcto funcionamiento del programa, registrando, cargando a los usuarios a la BD e iniciando sesion  | no hay | solicitud y aceptación de servicios por parte del trabajador |
 
 ---
