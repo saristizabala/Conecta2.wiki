@@ -35,6 +35,6 @@
 | HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
 |  | Juan David    |                       |   | 
-|Deuda Técnica  | Samuel   |  se logro la reconexion del forntend y el backend y el correcto funcionamiento del programa, registrando, cargando a los usuarios a la BD e iniciando sesion  |
+|Deuda Técnica  | Samuel   |  se logro la reconexion del forntend y el backend y el correcto funcionamiento del programa, registrando, cargando a los usuarios a la BD e iniciando sesion  | no hay | solicitud y aceptación de servicios por parte del trabajador |
 
 ---
