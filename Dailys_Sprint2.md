@@ -47,6 +47,6 @@
 | HU     | Developer | ¿Qué ha hecho?                                                                 | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|-----------|---------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------|
 |HU006  | Juan David    | Se realizó correctamente la HU006 y se incorporó la opción de edición del servicio publicado por parte del cliente |no hay | hacer que lleguen las solicitudes de servicio por parte del cliente al panel de solicitudes del trabajador| 
-|  | Samuel   |    | no hay | solicitud y aceptación de servicios por parte del trabajador |
+|HU004 - HU010  | Samuel   | se realizó correctamente el botón para la gestión de las cuentas del usuario cliente y el usuario trabajador    | no hay | subir el backend y el frontend de la app a render |
 
 ---
