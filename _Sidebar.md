@@ -9,7 +9,7 @@
 -----
 #### Desarrollo
 * [SprintBacklog1](SprintBacklog1)
-* [SprintBacklog]2(SprintBacklog2)
+* [SprintBacklog2(SprintBacklog2)
 -----
 #### Seguimiento
 * [Dailys_Sprint1](Dailys_Sprint1)
