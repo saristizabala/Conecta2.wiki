@@ -8,8 +8,8 @@
 * [Backlog](backlog)
 -----
 #### Desarrollo
-* [SprintBacklog](SprintBacklog)
-* [SprintBacklog](SprintBacklog)
+* [SprintBacklog1](SprintBacklog1)
+* [SprintBacklog]2(SprintBacklog2)
 -----
 #### Seguimiento
 * [Dailys_Sprint1](Dailys_Sprint1)
