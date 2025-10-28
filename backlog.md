@@ -9,7 +9,7 @@
 | [HU010](HU010) | Gestión de perfil de trabajador                              | M     |         | x       |         |         |         | Samuel      |
 | [HU005](HU005) | Publicación de servicios                                     | M     |         | X       |         |         |         | Juan David  |
 | [HU006](HU006) | Edición y eliminación de servicios publicados                | S     |         | X       |         |         |         | Juan David  |
-|  | Solicitud y aceptación de servicios por parte del trabajador | L     |         | X       |         |         |         | Samuel      |
+| [HU008](HU008)  | Solicitud y aceptación de servicios por parte del trabajador | L     |         | X       |         |         |         | Samuel      |
 | [HU014](HU014) | Solicitudes de servicio                                      | M     |         |         |X        |         |         | Samuel      |
 | [HU015](HU015) | Aceptación del servicio                                      | S     |         |         |X        |         |         | Juan David  |
 | [HU016](HU016) | Gestión de solicitudes de servicio                           | M     |         |         |X        |         |         | Samuel      |
