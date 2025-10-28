@@ -41,4 +41,13 @@ Tareas
 |3.4|Implementar cierre de sesión|Configurar función para finalizar sesión y redirigir al usuario a la pantalla de inicio.|M|
 |3.5|Pruebas de autenticación|Probar inicio y cierre de sesión con diferentes escenarios (correctos, erróneos, bloqueos).|S|
 
+## HU004 - Gestión de la cuenta cliente
+
+|ID | Tarea | Descripción | PHU*|
+|---|-------|-------------|-----------------|
+|4.1|Diseñar interfaz de gestión de cuenta del cliente|Crear vista donde el cliente pueda ver, editar o eliminar su información personal.|M|
+|4.2|Implementar actualización de datos del cliente|Permitir editar nombre, correo, teléfono y contraseña con validaciones de seguridad.|M|
+|4.3|Configurar mensajes y confirmaciones|Mostrar notificaciones claras al cliente al actualizar o eliminar su cuenta.|S|
+|4.4|Pruebas de gestión de cuenta|Verificar el correcto funcionamiento de la edición y eliminación de datos.|S|
+
 
