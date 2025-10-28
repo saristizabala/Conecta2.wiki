@@ -1,53 +1,51 @@
-# Sprint Backlog 1
+# Sprint Backlog 2
 
-**Objetivo: Permitir el registro y autenticación de usuarios (cliente o trabajador) para acceder a la app.**
+**Objetivo: Permitir que el cliente publique, modifique y elimine servicios, y gestione solicitudes dentro de la app.**
 
 | Código         | HU                                                           | PHU\* | Responsable |
 | -------------- | ------------------------------------------------------------ | ----- | ----------- |
-| [HU001](HU001) | Registro de cuenta de cliente                                | M     | Samuel      |
-| [HU002](HU002) | Registro de cuenta de trabajador                             | M     | Juan David  |
-| [HU003](HU003) | Autenticación de usuarios                                    | M     | Samuel      |
-| [HU004](HU004) | Gestión de la cuenta                                         | S     | Juan David  |
+| [HU010](HU010) | Gestión de perfil de trabajador                              | M     | Samuel      |
+| [HU005](HU005) | Publicación de servicios                                     | M     | Juan David  |
+| [HU006](HU006) | Edición y eliminación de servicios publicados                | M     | Juan David  |
+| [HU008](HU008) | Solicitud y aceptación de servicios por parte del trabajador | S     | Samuel      |
 
 Tareas
 
-## HU001 - Registro de cuenta cliente
+## HU010 - Gestión de perfil de trabajador  
 
 |ID | Tarea | Descripción | PHU*|
 |---|-------|-------------|-----------------|
-|1.1|Diseñar e implementar formulario de registro|Crear la interfaz con campos: nombre, correo, celular, contraseña y confirmación.|M|
-|1.2|Validar datos del cliente|Aplicar validaciones de campos vacíos, formato de correo, duplicados y complejidad de contraseña.|M|
-|1.3|Desarrollar servicio backend de registro|Crear endpoint para registrar al cliente, cifrar contraseña y guardar datos en la base de datos.|M|
-|1.4|Implementar verificación por correo|Enviar correo con token y activar cuenta solo tras confirmación.|M|
-|1.5|Pruebas y mensajes de confirmación|Verificar funcionamiento completo del registro y mostrar mensajes al usuario.|S|
+|1.1|Diseñar interfaz de perfil del trabajador|Crear vista donde el trabajador pueda ver y editar sus datos personales, experiencia y certificaciones.|M|
+|1.2|Implementar actualización de perfil|Permitir editar datos personales (nombre, correo, teléfono)|M|
+|1.3|Pruebas y validación de perfil|Verificar actualización y mensajes de error en distintos escenarios.|S|
 
-## HU002 - Registro de cuenta trabajador
 
-|ID | Tarea | Descripción | PHU*|
-|---|-------|-------------|-----------------|
-|2.1|Diseñar e implementar formulario de registro de trabajador|Crear formulario con campos: nombre, correo, celular, contraseña, confirmación y área de servicio.|M|
-|2.2|Validar datos del trabajador|Verificar campos vacíos, formato de correo, duplicados, complejidad de contraseña y coincidencia.|M|
-|2.3|Desarrollar servicio backend de registro|Crear endpoint para registrar al trabajador, cifrar contraseña y guardar datos en la base de datos.|M|
-|2.4|Implementar verificación por correo|Enviar correo de confirmación y activar cuenta solo tras validación.| |
-|2.5|Pruebas y mensajes de confirmación|Comprobar funcionamiento completo y mostrar mensajes de éxito o error al usuario.|S|
-
-## HU003 - Autenticación de usuarios
+## HU005 - Publicación de servicios
 
 |ID | Tarea | Descripción | PHU*|
 |---|-------|-------------|-----------------|
-|3.1|Diseñar pantalla de inicio de sesión|Crear formulario con campos de correo y contraseña, y opción para cerrar sesión.|M|
-|3.2|Desarrollar servicio backend de autenticación|Implementar endpoint de login con validación de credenciales y generación de token o sesión.|M|
-|3.3|Validar credenciales y bloqueos|Mostrar mensaje si las credenciales son incorrectas y bloquear usuario tras 3 intentos fallidos.|M|
-|3.4|Implementar cierre de sesión|Configurar función para finalizar sesión y redirigir al usuario a la pantalla de inicio.|M|
-|3.5|Pruebas de autenticación|Probar inicio y cierre de sesión con diferentes escenarios (correctos, erróneos, bloqueos).|S|
+|2.1|Diseñar formulario de publicación de servicios|Crear interfaz con campos: título, descripción, categoría, ubicación y fecha estimada.|M|
+|2.2|Implementar validaciones del formulario|Validar campos vacíos, fecha válida y categoría existente antes de guardar.|M|
+|2.3|Desarrollar servicio backend de publicación|Crear endpoint para registrar el servicio en la base de datos y asociarlo al cliente.M|
+|2.4|Mostrar servicio publicado|Mostrar el nuevo servicio en la lista de servicios disponibles y confirmar su creación.|M|
+|2.5|Pruebas de publicación|Verificar el flujo completo y los mensajes de error en caso de fallos.|S|
+
+## HU006 - Edición y eliminación de servicios publicados
+
+|ID | Tarea | Descripción | PHU*|
+|---|-------|-------------|-----------------|
+|3.1|Diseñar vista de gestión de servicios|Crear interfaz donde el cliente pueda ver, editar o eliminar sus servicios publicados.|M|
+|3.2|Implementar edición de servicios|Permitir modificar título, descripción, fecha y ubicación solo si el servicio está en estado “pendiente”.|M|
+|3.3|Implementar eliminación de servicios|Agregar confirmación antes de eliminar y eliminar el servicio de la lista disponible.|M|
+|3.4|Guardar registro de modificación|Registrar fecha y hora de la última edición en la base de datos.|M|
+|3.5|Pruebas de edición y eliminación|Verificar funcionamiento completo, mensajes de confirmación y validaciones.|S|
 
 ## HU004 - Gestión de la cuenta cliente
 
 |ID | Tarea | Descripción | PHU*|
 |---|-------|-------------|-----------------|
-|4.1|Diseñar interfaz de gestión de cuenta del cliente|Crear vista donde el cliente pueda ver, editar o eliminar su información personal.|M|
-|4.2|Implementar actualización de datos del cliente|Permitir editar nombre, correo, teléfono y contraseña con validaciones de seguridad.|M|
-|4.3|Configurar mensajes y confirmaciones|Mostrar notificaciones claras al cliente al actualizar o eliminar su cuenta.|S|
-|4.4|Pruebas de gestión de cuenta|Verificar el correcto funcionamiento de la edición y eliminación de datos.|S|
-
+|4.1|Lista de servicios “pendientes”|Vista para el trabajador con filtros por categoría/ubicación y detalle (título, descripción, fecha, cliente).|M|
+|4.2|Formulario de oferta|Campo de propuesta económica y mensaje opcional con validaciones (no vacío, números válidos).|M|
+|4.3|API de postulación|Endpoint para crear la postulación: verifica estado pendiente, una postulación por trabajador/servicio, guarda fecha/hora.|S|
+|4.4|Vista de ofertas para el cliente|Listado de ofertas recibidas por servicio (monto, mensaje, fecha, trabajador) para su evaluación/selección.|M|
 
