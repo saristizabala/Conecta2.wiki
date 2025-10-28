@@ -46,6 +46,6 @@ Tareas
 |---|-------|-------------|-----------------|
 |4.1|Lista de servicios “pendientes”|Vista para el trabajador con filtros por categoría/ubicación y detalle (título, descripción, fecha, cliente).|M|
 |4.2|Formulario de oferta|Campo de propuesta económica y mensaje opcional con validaciones (no vacío, números válidos).|M|
-|4.3|API de postulación|Endpoint para crear la postulación: verifica estado pendiente, una postulación por trabajador/servicio, guarda fecha/hora.|S|
+|4.3|API de postulación|Endpoint para crear la postulación: verifica estado pendiente, una postulación por trabajador/servicio, guarda fecha/hora.|M|
 |4.4|Vista de ofertas para el cliente|Listado de ofertas recibidas por servicio (monto, mensaje, fecha, trabajador) para su evaluación/selección.|M|
 
