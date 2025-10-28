@@ -40,7 +40,7 @@ Tareas
 |3.4|Guardar registro de modificación|Registrar fecha y hora de la última edición en la base de datos.|M|
 |3.5|Pruebas de edición y eliminación|Verificar funcionamiento completo, mensajes de confirmación y validaciones.|S|
 
-## HU004 - Gestión de la cuenta cliente
+## HU008 - Gestión de la cuenta cliente
 
 |ID | Tarea | Descripción | PHU*|
 |---|-------|-------------|-----------------|
