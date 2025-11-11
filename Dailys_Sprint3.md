@@ -21,8 +21,8 @@
 
 | HU     | Developer     | ¿Qué ha hecho?  | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|---------------|-----------------|---------------------------------------------------------------|-------------------|
-| HU-0014 | Samuel        | Terminé la modificación de la interfaz (frontend) de HU014. El formulario para solicitar servicios ya tiene el campo con el menú desplegable de categorías.              |    - La lógica del backend aún no filtra por categorias del trabajador                                                           | - Implementar la lógica del backend (controlador) para que las solicitudes se envíen solo a trabajadores de la misma categoría.            |
-| HU-0016 | Juan David    | - Terminé la modificación en la interfaz de Registro de Trabajador. El trabajador ya puede escoger su categoría (ej: "Aseo").               |     - No hay bloqueantes.                                                          |  - Empezar la lógica de HU016 (Enviar ofertas), permitiendo que el trabajador envíe precio, tiempo y observaciones (como dice la HU).                 |
+| HU-0014 | Samuel        | Terminé la modificación de la interfaz (frontend) de HU014. El formulario para solicitar servicios ya tiene el campo con el menú desplegable de categorías.              |    - La lógica del backend aún no filtra por categorias del trabajador                                                           | - Implementar la lógica para que las solicitudes se envíen solo a trabajadores de la misma categoría.            |
+| HU-0016 | Juan David    | - Terminé la modificación en la interfaz de Registro de Trabajador. El trabajador ya puede escoger su categoría (ej: "Aseo").               |     - No hay bloqueantes.                                                          |  - Empezar la lógica de HU016 (Enviar ofertas), permitiendo que el trabajador envíe precio, y descripcion|
 
 ---
 
