@@ -63,3 +63,29 @@
 | Deuda Técnica | Samuel        | he realizado las modificaciones pendientes en los formularios y en la actualización de los datos |  aun no valida si la contraseña ingresada es igual a la actual, para poder realizar la modificacion de la nueva contraseña                                                    |  voy a mejorar el servicio en el backend para que valide que las contraseñas|
 | HU-015 | Juan David    | - Revisé el controlador de HU015. La lógica de negociación (HU016) está bien, pero la aceptación (HU015) falla al actualizar la BD.                |    El problema persiste. El servicio no pasa de "Pendiente" a "En Curso" cuando se acepta el acuerdo. | Revisar la lógica de la transacción en el endpoint de "Aceptar Oferta" y hacer que funcione el servicio|
 
+---
+
+### N°6  
+**Fecha:** 13/11/2025  
+**Hora:** 09:20 a.m.  
+**Asistentes:** Developers: Samuel / Juan David  
+
+| HU     | Developer     | ¿Qué ha hecho?  | Bloqueantes                                                   | ¿Qué voy a hacer? |
+|--------|---------------|-----------------|---------------------------------------------------------------|-------------------|
+| Deuda Técnica | Samuel        | ya valida si la contraseña ingresada es igual a la actual, para poder realizar la modificación de la nueva contraseña     |  no hay bloqueantes  | colaborar en el desarrollo de la pasarela de pagos junto a mi compañero|
+| HU-015 | Juan David    | - se mejoro la lógica de la transacción en el endpoint de "Aceptar Oferta" y funciona el servicio, cambia el estado a pendiente de pago   | no hay bloqueantes |desarrollar la pasarela de pago para que se puedan simular pagos dentro de la app  |
+
+---
+
+### N°7  
+**Fecha:** 18/11/2025  
+**Hora:** 09:20 a.m.  
+**Asistentes:** Developers: Samuel / Juan David  
+
+| HU     | Developer     | ¿Qué ha hecho?  | Bloqueantes                                                   | ¿Qué voy a hacer? |
+|--------|---------------|-----------------|---------------------------------------------------------------|-------------------|
+| Deuda Técnica | Samuel        | ya valida si la contraseña ingresada es igual a la actual, para poder realizar la modificacion de la nueva contraseña     |  no hay bloqueantes  | colaborar en el desarrollo de la pasarela de pagos junto a mi compañero|
+| HU-015 | Juan David    | - se mejoro la lógica de la transacción en el endpoint de "Aceptar Oferta" y funciona el servicio, cambia el estado a pendiente de pago   | no hay bloqueantes |desarrollar la pasarela de pago para que se puedan simular pagos dentro de la app  |
+
+
+
