@@ -13,8 +13,8 @@
 | [HU014](HU014) | Solicitudes de servicio                                      | M     |         |         |X        |         |         | Samuel      |
 | [HU015](HU015) | Aceptación del servicio                                      | S     |         |         |X        |         |         | Juan David  |
 | [HU016](HU016) | Gestión de solicitudes de servicio                           | M     |         |         |X        |         |         | Samuel      |
-| [HU007](HU007) | Calificación del Servicio                                    | M     |         |         |X        |         |         | Juan David  |
-| [HU011](HU011) | Sistema de Pago y Gestión                                    | L     |         |         |         |X        |         | Juan David  |
+| [HU011](HU011) | Sistema de Pago y Gestión                                    | L     |         |         |X        |         |         | Juan David  |
+| [HU007](HU007) | Calificación del Servicio                                    | M     |         |         |         |X        |         | Juan David  |
 | [HU012](HU012) | Generación de comprobantes de pago                           | M     |         |         |         |X        |         | Samuel      |
 | [HU009](HU009) | Sistema de calificación y reseñas de servicios               | S     |         |         |         |X        |         | Samuel      |
 | [HU013](HU013) | Soporte y atención al usuario                                | L     |         |         |         |X        |         | Juan David  |
