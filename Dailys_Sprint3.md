@@ -84,7 +84,7 @@
 
 | HU     | Developer     | ¿Qué ha hecho?  | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|---------------|-----------------|---------------------------------------------------------------|-------------------|
-|HU-011  | Samuel        |- Crear los archivos para consumir el microservicio de pasarela de pagos simulada con test en Stripe|no hay bloqueantes||
+|HU-011  | Samuel        |- Crear los archivos para consumir el microservicio de pasarela de pagos simulada con test en Stripe|no hay bloqueantes|Ayudar a mi compañero para mejorar la logica visual de los estados|
 |HU-011  | Juan David    | - Modificar los endpoints con las claves generados por stripes y modificar frontend para visualizacion al consumir la api| al realizar el pago el flujo queda en esta "pendientepago" y no cambia a "encurso"|Modificar el flujo para que se actualice correctamente|
 
 
