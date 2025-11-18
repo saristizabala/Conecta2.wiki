@@ -84,8 +84,8 @@
 
 | HU     | Developer     | ¿Qué ha hecho?  | Bloqueantes                                                   | ¿Qué voy a hacer? |
 |--------|---------------|-----------------|---------------------------------------------------------------|-------------------|
-| Deuda Técnica | Samuel        | ya valida si la contraseña ingresada es igual a la actual, para poder realizar la modificacion de la nueva contraseña     |  no hay bloqueantes  | colaborar en el desarrollo de la pasarela de pagos junto a mi compañero|
-| HU-015 | Juan David    | - se mejoro la lógica de la transacción en el endpoint de "Aceptar Oferta" y funciona el servicio, cambia el estado a pendiente de pago   | no hay bloqueantes |desarrollar la pasarela de pago para que se puedan simular pagos dentro de la app  |
+|HU-011  | Samuel        |- Crear los archivos para consumir el microservicio de pasarela de pagos simulada con test en Stripe|no hay bloqueantes||
+|HU-011  | Juan David    | - Modificar los endpoints con las claves generados por stripes y modificar frontend para visualizacion al consumir la api| al realizar el pago el flujo queda en esta "pendientepago" y no cambia a "encurso"|Modificar el flujo para que se actualice correctamente|
 
 
 
