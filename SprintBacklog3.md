@@ -1,6 +1,6 @@
 # Sprint Backlog 3
 
-**Objetivo: completar el proceso de solicitud y gestión de servicios, permitiendo que los usuarios puedan pedir, aceptar y calificar los trabajos dentro de la app.**
+**Objetivo: completar el proceso de solicitud y gestión de servicios, permitiendo que los usuarios puedan pedir, aceptar y realizar el pago de los trabajos dentro de la app.**
 
 | Código         | HU                                                           | PHU\* | Responsable             |
 | -------------- | ------------------------------------------------------------ | ----- | ------------------------|
