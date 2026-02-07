@@ -4,8 +4,8 @@
 
 | Código         | HU                                                           | PHU\* | Responsable |
 | -------------- | ------------------------------------------------------------ | ----- | ----------- |
-| [HU001](HU001) | Registro de cuenta de cliente                                | M     | Samuel      |
+| [HU001](HU001) | Registro de cuenta de cliente                                | M     | Andres      |
 | [HU002](HU002) | Registro de cuenta de trabajador                             | M     | Juan David  |
 | [HU003](HU003) | Autenticación de usuarios                                    | M     | Samuel      |
-| [HU004](HU004) | Gestión de la cuenta                                         | S     | Juan David  |
+| [HU004](HU004) | Gestión de la cuenta                                         | S     | Andres  |
 
