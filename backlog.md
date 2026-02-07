@@ -4,22 +4,22 @@
 | -------------- | ------------------------------------------------------------ | ----- | ------- | ------- | ------- | ------- | ------- | ----------- |
 | [HU001](HU001) | Registro de cuenta de cliente                                | M     | X       |         |         |         |         | Samuel      |
 | [HU002](HU002) | Registro de cuenta de trabajador                             | M     | X       |         |         |         |         | Juan David  |
-| [HU003](HU003) | Autenticación de usuarios                                    | M     | X       |         |         |         |         | Samuel      |
+| [HU003](HU003) | Autenticación de usuarios                                    | M     | X       |         |         |         |         | Andres      |
 | [HU004](HU004) | Gestión de la cuenta                                         | S     | X       |         |         |         |         | Juan David  | 
 | [HU010](HU010) | Gestión de perfil de trabajador                              | M     |         | x       |         |         |         | Samuel      |
-| [HU005](HU005) | Publicación de servicios                                     | M     |         | X       |         |         |         | Juan David  |
+| [HU005](HU005) | Publicación de servicios                                     | M     |         | X       |         |         |         | Andres  |
 | [HU006](HU006) | Edición y eliminación de servicios publicados                | S     |         | X       |         |         |         | Juan David  |
 | [HU008](HU008)  | Solicitud y aceptación de servicios por parte del trabajador | L     |         | X       |         |         |         | Samuel      |
-| [HU014](HU014) | Solicitudes de servicio                                      | M     |         |         |X        |         |         | Samuel      |
+| [HU014](HU014) | Solicitudes de servicio                                      | M     |         |         |X        |         |         | Andres       |
 | [HU015](HU015) | Aceptación del servicio                                      | S     |         |         |X        |         |         | Juan David  |
 | [HU016](HU016) | Gestión de solicitudes de servicio                           | M     |         |         |X        |         |         | Samuel      |
-| [HU011](HU011) | Sistema de Pago y Gestión                                    | L     |         |         |X        |         |         | Juan David  |
+| [HU011](HU011) | Sistema de Pago y Gestión                                    | L     |         |         |X        |         |         | Andres   |
 | [HU007](HU007) | Calificación del Servicio                                    | M     |         |         |         |X        |         | Juan David  |
 | [HU012](HU012) | Generación de comprobantes de pago                           | M     |         |         |         |X        |         | Samuel      |
-| [HU009](HU009) | Sistema de calificación y reseñas de servicios               | S     |         |         |         |X        |         | Samuel      |
+| [HU009](HU009) | Sistema de calificación y reseñas de servicios               | S     |         |         |         |X        |         | Andres      |
 | [HU013](HU013) | Soporte y atención al usuario                                | L     |         |         |         |X        |         | Juan David  |
 | [HU017](HU017) | Vinculación y seguimiento de los pagos y servicios           | L     |         |         |         |         | X       | Samuel      |
-| [HU018](HU018) | Gestión de estado de los servicios                           | M     |         |         |         |         | X       | Juan David  |
+| [HU018](HU018) | Gestión de estado de los servicios                           | M     |         |         |         |         | X       | Andres   |
 | [HU019](HU019) | Visualización del estado de los servicios                    | S     |         |         |         |         | X       | Samuel      |
 | [HU020](HU020) | Administración para gestión del sistema                      | L     |         |         |         |         | X       | Juan David  |
 
